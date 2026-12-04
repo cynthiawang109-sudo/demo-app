@@ -6,7 +6,7 @@ on:
 
 jobs:
   notify-success:
-    uses: cynthiawang109-sudo/ai-workspace-kit/.github/workflows/slack-notify.yml@e3a66ed021ebb250b04702f5c2fc1382f381dc33
+    uses: cynthiawang109-sudo/ai-workspace-kit/.github/workflows/slack-notify.yml@55fa3786702e8194bbf905453108b2bae9e62e80
     with:
       text: >-
         demo-app release ${{ github.event.release.tag_name }} published successfully:
